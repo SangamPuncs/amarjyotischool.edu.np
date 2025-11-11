@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your School Name — Home</title>
+  <meta name="description" content="Official website for Your School Name — admissions, news, staff, events, contact." />
+  <style>
+    :root{--accent:#0b74da;--muted:#6b7280;--card:#ffffff;--bg:#f7fafc}
+    *{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;background:var(--bg);color:#0f172a}
+    header{background:linear-gradient(90deg,var(--accent),#06b6d4);color:#fff;padding:28px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:18px;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:center;padding:48px 0}
+    .hero h1{font-size:28px;margin:0 0 8px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta{display:inline-block;background:#fff;color:var(--accent);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{flex:1;text-align:center}
+    .stat strong{display:block;font-size:20px}
+
+    section{padding:36px 0}
+    h2{margin:0 0 12px}
+
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .teachers .teacher{display:flex;gap:12px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:10px;background:linear-gradient(180deg,#e6eef9,#fff);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    .two-col{display:grid;grid-template-columns:1fr 340px;gap:20px}
+    form label{display:block;font-size:13px;margin-top:10px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin-top:6px}
+    button{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;border:0;font-weight:700;margin-top:12px}
+
+    footer{padding:20px 0;background:#0b1220;color:#cbd5e1}
+    @media(max-width:880px){.hero{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.nav{display:none}nav{display:none}}
+  .fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}.visible{opacity:1;transform:none}
+  </style>
+</head>
+<body>
+<header style="background: linear-gradient(90deg, #0b74da, #1a9cff); padding: 20px 0;">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+    
+    <!-- Logo + School Name on the left -->
+    <div style="display:flex;align-items:center;gap:16px">
+      <!-- Logo -->
+      <div class="logo" style="width:100px;height:100px;overflow:hidden;">
+  <img src="logo.png" alt="School Logo" style="width:100%;height:100%;object-fit:contain;">
+</div>
+      <!-- School Name -->
+      <div>
+        <div style="font-weight:900;font-size:28px;color:#fff;text-shadow: 1px 1px 6px rgba(0,0,0,0.5);">
+          Shree Amar Jyoti Secondary School
+        </div>
+        <div style="font-size:14px;color:rgba(255,255,255,0.9);margin-top:2px;">
+          Established 2019 • Excellence in Education
+        </div>
+      </div>
+    </div>
+    
+    <!-- Navigation on the right -->
+    <nav>
+      <a href="#about" style="margin:0 12px;color:#fff;text-decoration:none;font-weight:600;">About</a>
+      <a href="#admissions" style="margin:0 12px;color:#fff;text-decoration:none;font-weight:600;">Admissions</a>
+      <a href="#teachers" style="margin:0 12px;color:#fff;text-decoration:none;font-weight:600;">Teachers</a>
+      <a href="#gallery" style="margin:0 12px;color:#fff;text-decoration:none;font-weight:600;">Gallery</a>
+      <a href="#contact" style="margin:0 12px;color:#fff;text-decoration:none;font-weight:600;">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+  <main class="container">
+    <section class="fade-in" class="hero">
+      <div>
+        <h1>Welcome to Shree Amar Jyoti Secondary School</h1>
+        <p class="lead">A caring community where students discover curiosity, confidence, and character. We provide academic excellence alongside sports, arts, and values-based learning.</p>
+        <a href="#admissions" class="cta">Apply Now</a>
+        <div class="stats">
+  <div class="stat"><strong class="count" data-target="290">0</strong>Students</div>
+  <div class="stat"><strong class="count" data-target="17">0</strong>Teachers</div>
+  <div class="stat"><strong class="count" data-target="120">0</strong> m<sup>2</sup> School</div>
+</div>
+
+<style>
+.stats {
+  display: flex;
+  gap: 40px;
+  font-family: Arial, sans-serif;
+}
+.stat {
+  font-size: 24px;
+  font-weight: bold;
+}
+</style>
+
+<script>
+const counters = document.querySelectorAll('.count');
+
+counters.forEach(counter => {
+  const updateCount = () => {
+    const target = +counter.getAttribute('data-target');
+    let count = +counter.innerText;
+    const increment = Math.ceil(target / 100); // speed
+
+    if(count < target) {
+      counter.innerText = count + increment > target ? target : count + increment;
+      setTimeout(updateCount, 20);
+    } else {
+      counter.innerText = target;
+    }
+  };
+
+  updateCount();
+});
+</script>
+      </div>
+      <aside class="card">
+        <h3>Latest News</h3>
+        <ul style="padding-left:16px;color:var(--muted)">
+          <li>Term exams start on X date</li>
+          <li>Sports day results released</li>
+          <li>New library inaugurated</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="fade-in" id="principal" class="card fade-in" style="margin-top:32px">
+      <h2>Principal's Message</h2>
+      <div style="display:flex;gap:18px;align-items:flex-start">
+        <img src="principal.jpg" alt="Principal" style="width:90px;height:90px;border-radius:12px;object-fit:cover;">
+        <p style="color:var(--muted)">Welcome to our school community. We believe every child has the potential to learn, lead, and create a positive impact. Our focus is on character, curiosity, and respect. I invite you to explore our environment of care and excellence.</p>
+      </div>
+    </section>
+
+    <section class="fade-in" id="about">
+      <h2>About Us</h2>
+      <p style="color:var(--muted)">Your School Name has been serving the community since 20XX, focusing on holistic growth: academics, character, and creativity. We follow a structured curriculum and offer extra-curricular activities including football, debate, music, and coding clubs.</p>
+    </section>
+
+    <section class="fade-in" id="admissions" class="card">
+      <h2>Admissions</h2>
+      <div class="two-col">
+        <div>
+          <p class="lead">Admission open for Nursery — Grade 10. Please fill the form to request a prospectus or visit the school office.</p>
+          <h3>Requirements</h3>
+          <ul style="color:var(--muted)">
+            <li>Copy of birth certificate</li>
+            <li>Previous school record (if applicable)</li>
+            <li>Passport size photo</li>
+          </ul>
+        </div>
+        <div>
+          <form class="card" aria-label="Admission form">
+            <label for="name">Full name</label>
+            <input id="name" placeholder="Student full name" />
+            <label for="grade">Applying for grade</label>
+            <select id="grade"><option>Nursery</option><option>KG</option><option>1</option><option>2</option><option>3</option><option>...</option></select>
+            <label for="phone">Parent phone</label>
+            <input id="phone" placeholder="98XXXXXXXX" />
+            <label for="notes">Additional notes</label>
+            <textarea id="notes" rows="4" placeholder="Allergies, special needs, etc."></textarea>
+            <button type="button" onclick="alert('This is a template. Wire up form handling or change to mailto/server endpoint.')">Submit request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+   <section class="fade-in" id="teachers">
+  <h2>Our Teachers</h2>
+  <div class="grid-3 teachers">
+    <div class="card teacher">
+      <div class="avatar">
+        <img src="images/teacher1.jpg" alt="Mr. A. Bhat">
+      </div>
+      <div>
+        <strong>Mr. A. Bhat</strong>
+        <div style="color:var(--muted)">Math Teacher • B.Sc, MEd</div>
+      </div>
+    </div>
+
+    <div class="card teacher">
+      <div class="avatar">
+        <img src="images/teacher2.jpg" alt="Ms. C. Dahal">
+      </div>
+      <div>
+        <strong>Ms. C. Dahal</strong>
+        <div style="color:var(--muted)">English • MA</div>
+      </div>
+    </div>
+
+    <div class="card teacher">
+      <div class="avatar">
+        <img src="images/teacher3.jpg" alt="Mrs. E. Foji">
+      </div>
+      <div>
+        <strong>Mrs. E. Foji</strong>
+        <div style="color:var(--muted)">Science • M.Sc</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="fade-in" id="contact" class="card">
+      <h2>Contact & Visit</h2>
+      <div class="two-col">
+        <div>
+          <p style="color:var(--muted)"><strong>Address:</strong> Malika-3, Dandagaun, Nepal.<br><strong>Phone:</strong>9857638376<br><strong>Email:</strong>amarjoty268@gmail.com</p>
+          <div style="margin-top:12px">
+            <!-- Replace src with your Google Maps embed link -->
+            <div style="margin-top:12px">
+  <!-- Updated Google Maps embed -->
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d888.5247639877044!2d83.33367047021058!3d28.40824923043576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39961988ad62d215%3A0x9c02c5ea77245a5c!2sShree%20Amar%20Jyoti%20Secondary%20School!5e1!3m2!1sen!2snp!4v1762863818138!5m2!1sen!2snp" 
+    width="100%" 
+    height="200" 
+    style="border:0;border-radius:8px" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+        </div>
+        <div>
+          <form class="card" onsubmit="event.preventDefault();alert('Thanks — feature placeholder')">
+            <label for="msgname">Your name</label>
+            <input id="msgname" />
+            <label for="msg">Message</label>
+            <textarea id="msg" rows="5"></textarea>
+            <button type="submit">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+      
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>&copy; <span id="year"></span> Shree Amar Jyoti Secondary School — All rights reserved.</div>
+      <div style="color:rgba(255,255,255,0.8)">Designed By Sangam Studio • Contact:sangampunmagarofficial09@gmail.com</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')})},{threshold:0.1});document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
